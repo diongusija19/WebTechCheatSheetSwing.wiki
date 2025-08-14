@@ -1,66 +1,54 @@
 🖥️ WebTechCheatSheetSwing
 
-A simple, offline, and cross-platform Java Swing application for quick access to HTML, CSS, and JavaScript cheat sheets.
-Perfect for beginners and experienced developers who want a fast reference without opening a browser.
+Welcome to WebTechCheatSheetSwing, a simple and interactive desktop application built with Java Swing that provides quick reference guides for HTML, CSS, and JavaScript.
+Whether you're learning web development or just need a handy reference, this app gives you essential syntax and examples at your fingertips.
 
-✨ Features
+📌 Features
 
-📂 Tabbed Interface — HTML, CSS, and JavaScript sections in a clean, organized layout.
+Multi-Tab Interface — Separate tabs for HTML, CSS, and JavaScript cheatsheets.
 
-📋 Copy to Clipboard — One-click button to instantly copy the code from any tab.
+Clean & User-Friendly UI — Built with Java Swing for fast performance.
 
-🔤 Code-Friendly Display — Monospaced font for better code readability.
+Copy-Paste Ready — Quickly grab snippets to use in your projects.
 
-⚡ Offline & Lightweight — Runs without internet; minimal system resources.
+Lightweight & Portable — No heavy dependencies.
 
-💻 Cross-Platform — Works on Windows, macOS, and Linux.
+🚀 Installation
+Prerequisites
 
-📸 Screenshots
+Java 8+ installed on your machine
+[Download Java here](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
 
-(Replace with real screenshots from your app)
+Git for cloning the repository
 
-Main Interface:
+Steps
 
+Clone the repository:
 
-📂 Project Structure
-WebTechCheatSheetSwing/
-│
-├── WebTechCheatSheetSwing.java    # Main source code
-└── README.md                      # Main project documentation
-
-🛠 Prerequisites
-
-Java 15+ (Required for multi-line text blocks """)
-
-No external libraries — uses Java Swing (included with Java SE).
-
-🚀 Getting Started
-1️⃣ Clone the Repository
 git clone https://github.com/diongusija19/WebTechCheatSheetSwing.git
+
+
+Navigate into the project folder:
+
 cd WebTechCheatSheetSwing
 
-2️⃣ Compile the Application
-javac WebTechCheatSheetSwing.java
 
-3️⃣ Run the Application
+Compile and run:
+
+javac WebTechCheatSheetSwing.java
 java WebTechCheatSheetSwing
 
-📚 How to Use
+📖 Usage
 
 Launch the application.
 
-Select a tab: HTML, CSS, or JavaScript.
+Switch between HTML, CSS, and JavaScript tabs.
 
-Scroll through the cheat sheet.
+Copy code snippets directly into your projects.
 
-Press Copy to Clipboard to paste it anywhere.
+📷 Screenshots
 
-📖 Learning Resources
+(Add screenshots here once you have them)
+Example:
 
-Java Swing Tutorial (Oracle)
-
-MDN Web Docs – HTML
-
-MDN Web Docs – CSS
-
-MDN Web Docs – JavaScript
+![HTML Tab Screenshot](utilites/Screenshot%202025-08-13%20at%2010.49.02 AM.png)
