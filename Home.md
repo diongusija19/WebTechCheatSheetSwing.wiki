@@ -52,3 +52,4 @@ Copy code snippets directly into your projects.
 Example:
 
 ![HTML Tab Screenshot](utilites/Screenshot%202025-08-13%20at%2010.49.02 AM.png)
+<img width="710" height="518" alt="Screenshot 2025-08-13 at 10 49 02 AM" src="https://github.com/user-attachments/assets/3831dad5-7c75-45b1-bf60-9ecd2e4c282b" />
