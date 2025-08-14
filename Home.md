@@ -51,4 +51,4 @@ Copy code snippets directly into your projects.
 (Add screenshots here once you have them)
 Example:
 
-![HTML Tab Screenshot](utilites/Screenshot%202025-08-13%20at%2010.49.02 AM.png)
+![HTML Tab Screenshot](/Users/diongusija/Desktop/Java_Assignment_4/utilites/Screenshot 2025-08-13 at 10.49.02 AM.png)
